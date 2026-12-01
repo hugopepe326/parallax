@@ -1,0 +1,6 @@
+{
+  "name": "Relieve 3D — Estudio de Parallax Fotográfico",
+  "description": "Transforma cualquier fotografía en una escena 3D con efecto parallax realista respetando su relación de aspecto, con ajustes avanzados y exportación en formatos 3D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
